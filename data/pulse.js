@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-28T20:38:00Z",
+  "updatedAt": "2026-11-28T22:38:53Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -35,60 +35,69 @@ window.SEISMIC_PULSE = {
     }
   ],
   "mindshare": {
-    "date": "2026-11-28",
-    "note": "Son 48 saatin Seismic ile ilişkili gelişmelerinden beş konu. Doğrudan Seismic kaynaklı yeni bir duyuru yok; konular 26–27 Kasım haberlerinden seçildi. Her konuda haberin ne olduğu ve Seismic'e nasıl bağlandığı yazıyor; içeriği kendi sesinle sen yazarsın.",
+    "date": "2026-11-29",
+    "note": "Son 48 saatin Seismic ile ilişkili gelişmelerinden beş konu. Doğrudan Seismic kaynaklı yeni bir duyuru yok; konular 27–28 Kasım haberlerinden seçildi. Her konuda haberin ne olduğu ve Seismic'e nasıl bağlandığı yazıyor; içeriği kendi sesinle sen yazarsın.",
     "topics": [
       {
-        "id": "midnight-wea-netstars",
-        "category": "Gizlilik",
-        "title": "Midnight Foundation, WEA Japan ve Netstars, işyerleri için gizli stablecoin ödemelerini incelemek üzere anlaştı",
-        "angle": "Midnight Foundation, WEA Japan ve Netstars 27 Kasım'da bir mutabakat zaptı imzaladı: işyeri bakiyelerinin ve ödeme kayıtlarının herkese açık olmadan tutulması, otomatik mutabakat, anahtar güvenliği ve gizlilik özelliklerinin birden çok ağda kullanılabilmesi incelenecek. Seismic bağlantısı: işletmelerin stablecoin ile ödeme alırken ticari bilgilerini gizli tutabilmesi, Seismic'in de üzerinde çalıştığı temel sorun. Dikkat: bu bir inceleme anlaşmasıdır, ticari başlangıç tarihi yok. Midnight sıfır bilgi ispatlarıyla çalışıyor, Seismic ise TEE tabanlı kendi zincirini kuruyor; Seismic'in bu girişimle ilişkisi yok.",
-        "source": "crypto.news",
-        "date": "2026-11-27",
-        "url": "https://crypto.news/midnight-foundation-wea-japan-netstars-payments/",
-        "image": "https://media.crypto.news/2025/07/crypto-news-Payments-are-broken-and-stablecoins-are-rapidly-fixing-them-option04.webp"
+        "id": "bnbchain-woori-bpn",
+        "category": "Bankalar",
+        "title": "BNB Chain, Woori Bank ve BPN'in sınır ötesi stablecoin ödemeleri için pilot planladığı bildirildi",
+        "angle": "BNB Chain'in, Woori Bank ve Better Payment Network (BPN) ile Güney Kore–Brezilya ve Güney Kore–Hong Kong arasında sınır ötesi stablecoin ödemelerini deneyecek bir pilot yürüteceği 28 Kasım'da bildirildi. Seismic bağlantısı: bankaların stablecoin'i sınır ötesi ödemelerde denemesi, Seismic'in fintech ve neobank'lara sağladığı ödeme altyapısıyla aynı alan. Dikkat: takvim ve kullanılacak stablecoin'ler açıklanmadı; Crypto Briefing, haberin yayımlandığı sırada Woori Bank ve BPN'den resmi doğrulama olmadığını yazıyor. Seismic'in bu pilotla ilişkisi yok.",
+        "source": "Crypto Briefing",
+        "date": "2026-11-28",
+        "url": "https://cryptobriefing.com/bnb-chain-woori-bank-bpn-stablecoin-pilot/",
+        "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28070543/library-bnb-chain-woori-bank-and-bpn-reportedly-plan-cross-borde-800x450.jpg"
       },
       {
-        "id": "visa-nbx-flex",
+        "id": "binance-pay-bhutan",
         "category": "Ödemeler",
-        "title": "Visa ve NBX, geleneksel para ve stablecoin bakiyesini tek kartta birleştiren Visa Flex kartını 2027 için planlıyor",
-        "angle": "Visa, NBX, Tieto Banktech ve IDT Finance 26 Kasım'da, kullanıcının tek kartla geleneksel para ya da desteklenen stablecoin bakiyesinden ödeme yapmasını sağlayacak NBX Visa Flex Card planını duyurdu; kartın 2027'de Norveç, İsveç, Danimarka, Finlandiya ve Almanya'da banka kartı olarak çıkması planlanıyor. Seismic bağlantısı: stablecoin bakiyesini kartla harcanabilir hâle getirmek, Seismic altyapısını kullanan neobank'ların sunduğu kart ve çoklu para birimi hesaplarıyla aynı ihtiyaç. Dikkat: kart henüz çıkmadı, tarih ve ülkeler plandır. Seismic'in Visa ya da NBX ile açıklanmış bir ilişkisi yok.",
-        "source": "Electronic Payments International",
-        "date": "2026-11-27",
-        "url": "https://www.electronicpaymentsinternational.com/news/visa-and-nbx-plan-stablecoin-linked-payment-card/",
-        "image": "https://www.electronicpaymentsinternational.com/wp-content/uploads/sites/4/2026/11/visa-27thNov.jpg"
+        "title": "Binance Pay, DK Bank ve Tether, Bhutan'daki işyerlerinde stablecoin ödemelerini yaymak için mutabakat zaptı imzaladı",
+        "angle": "Binance Pay, DK Bank ve Tether 28 Kasım'da, Bhutan'daki işyerlerine USDT ile başlayarak stablecoin ödemelerini getirmek için mutabakat zaptı imzaladı; mevcut ağda 3.700'den fazla işyeri ödemeyi Bhutan ngultrumu olarak alıyor. Seismic bağlantısı: müşterinin stablecoin ile ödediği, işyerinin yerel para birimiyle tahsil ettiği model, Seismic'in çalıştığı stablecoin ödeme altyapısı alanında. Dikkat: mutabakat zaptı bağlayıcı değil, başlangıç tarihi kesinleşmedi. Seismic'in Binance Pay, DK Bank veya Tether ile açıklanmış bir ilişkisi yok.",
+        "source": "Binance basın bülteni (PR Newswire)",
+        "date": "2026-11-28",
+        "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html"
       },
       {
-        "id": "b3-open-brl",
-        "category": "Bankalar",
-        "title": "Brezilya'da B3 ve altı büyük finans kuruluşu ortak real stablecoin'i Open BRL için bir araya geldi",
-        "angle": "Valor Econômico'nun 27 Kasım tarihli haberine göre Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander ve XP, B3'ün Open BRL girişimine katılıyor; token'ı Banco B3 bire bir real rezerviyle çıkaracak ve 2027'nin ilk çeyreğinde başlaması planlanıyor. Seismic bağlantısı: rakip bankaların ortak bir stablecoin'i kurumlar arası ödeme ve takas varlığı olarak benimsemesi, stablecoin'lerin bankacılık altyapısına yerleştiğini gösteriyor; Seismic de bu alanda fintech ve neobank'lara altyapı sağlıyor. Dikkat: ürün henüz çalışmıyor ve kurumların taahhütleri açıklanmadı. Seismic'in B3 ya da bu bankalarla ilişkisi yok.",
-        "source": "crypto.news",
-        "date": "2026-11-27",
-        "url": "https://crypto.news/brazil-b3-banks-open-brl-stablecoin-launch/",
-        "image": "https://media.crypto.news/2025/03/crypto-news-Brazil-option02.webp"
-      },
-      {
-        "id": "orbital-fees",
+        "id": "usd1-depeg",
         "category": "Pazar",
-        "title": "Orbital: borsadan yapılan stablecoin ödemelerinde çekim ücreti küçük alışverişlerin maliyetini belirgin biçimde artırıyor",
-        "angle": "Orbital, 11 borsadan Ekim'de yapılan 24,8 milyon USDT ve USDC çekimini inceledi; şirkete göre işyerlerine gelen stablecoin ödemelerinin yaklaşık yüzde 70'i doğrudan borsalardan geliyor ve sabit çekim ücretleri 20 dolarlık bir alışverişe yüzde 10'a varan ek maliyet bindirebiliyor. Seismic bağlantısı: stablecoin ödemelerinin kullanıcıya gerçek maliyeti, paranın nerede tutulduğuna ve hangi ağdan gönderildiğine bağlı; bu, stablecoin hesabı ve ödeme akışı sunan altyapılar için de önemli bir soru. Dikkat: veriler Orbital'in kendi ödeme ve ücret verisine dayanıyor. Seismic'in Orbital ile ilişkisi yok.",
-        "source": "Orbital (PR Newswire)",
-        "date": "2026-11-27",
-        "url": "https://www.prnewswire.com/news-releases/stablecoin-fees-could-add-10-to-a-20-purchase-research-finds-ahead-of-black-friday-302951697.html"
+        "title": "World Liberty Financial'ın stablecoin'i USD1, WLFI'daki sert düşüş sırasında 1 doların altına indi",
+        "angle": "World Liberty Financial'ın stablecoin'i USD1, 28 Kasım'da WLFI token'ındaki sert düşüş sırasında borsalarda 0,94–0,96 dolar aralığına indi, sonra yeniden 1 dolara yaklaştı. Seismic bağlantısı: olay, bir stablecoin'in itfa düzeninin baskı altında nasıl davrandığını gösteriyor; stablecoin üzerine ödeme altyapısı kuran herkes için ihraççı riski konusu. Dikkat: fiyatlar hızla değişiyor, rakamlar haberin yayın anına ait; bu bir yatırım değerlendirmesi değildir. Seismic'in USD1 veya World Liberty Financial ile ilişkisi yok.",
+        "source": "Crypto Briefing",
+        "date": "2026-11-28",
+        "url": "https://cryptobriefing.com/trump-usd1-stablecoin-depegs-dollar/",
+        "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28022811/library-trump-family-s-usd1-stablecoin-slips-below-its-dollar-pe-800x450.jpg"
       },
       {
-        "id": "hsbc-redcoin",
+        "id": "ecb-hernandez-de-cos",
         "category": "Bankalar",
-        "title": "HSBC: Hong Kong doları stablecoin'i RedCoin'i ilk ayında 100 binden fazla kişi kullandı",
-        "angle": "HSBC 26 Kasım'da, Ekim'de çıkardığı Hong Kong dolarına endeksli stablecoin RedCoin'i ilk ayda 100 binden fazla kişinin kullandığını açıkladı; RedCoin bankanın PayMe uygulamasında arkadaşlara gönderilebiliyor ve 100 binden fazla işyerinde ödemede kullanılabiliyor. Seismic bağlantısı: büyük bir bankanın stablecoin'i doğrudan bireysel müşterilerin günlük ödemelerine sokması, Seismic'in altyapı sağladığı stablecoin'li finans uygulamalarıyla aynı alanda somut bir kullanım verisi. Dikkat: rakam bankanın kendi açıklamasıdır. Seismic'in HSBC ile açıklanmış bir ilişkisi yok.",
-        "source": "South China Morning Post",
-        "date": "2026-11-26",
-        "url": "https://www.scmp.com/business/article/3375825/hsbc-sees-more-100000-users-its-stablecoin-first-month-launch"
+        "title": "Avrupa Merkez Bankası başkanlığına aday gösterilen Hernández de Cos, stablecoin yerine token'laştırılmış banka mevduatını öne çıkarıyor",
+        "angle": "Avrupa Birliği Zirvesi 26 Kasım'da Pablo Hernández de Cos'u Avrupa Merkez Bankası başkanlığına aday gösterdi; CoinDesk'in derlemesine göre aday, stablecoin'ler yerine token'laştırılmış banka mevduatını destekliyor. Seismic bağlantısı: avro bölgesinde stablecoin'lere nasıl bakılacağı, Avrupa'da stablecoin tabanlı hesap ve ödeme sunan fintech ve neobank'ların düzenleyici ortamını etkiliyor. Dikkat: bu bir adaylıktır, atama kesinleşmedi; aktarılanlar adayın önceki açıklamalarıdır, yeni bir politika kararı değil. Seismic'in Avrupa Merkez Bankası ile ilişkisi yok.",
+        "source": "CoinDesk",
+        "date": "2026-11-27",
+        "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
+      },
+      {
+        "id": "boj-reserve-rules",
+        "category": "Düzenleme",
+        "title": "Japonya Merkez Bankası yöneticisi: stablecoin'lerin karşılık varlıkları sıkı kurallara bağlanmalı",
+        "angle": "Japonya Merkez Bankası İcra Direktörü Kazushige Kamiyama 27 Kasım'da Tokyo'daki bir IMF seminerinde, stablecoin'lerin karşılık varlıklarının ve işleyişinin sıkı denetlenmesi ve merkez bankası parasıyla bağlantısının bilinçli tasarlanması gerektiğini söyledi. Seismic bağlantısı: karşılık ve işleyiş kuralları, stablecoin ile çalışan her altyapı sağlayıcısının uyacağı çerçeveyi belirliyor. Dikkat: bunlar bir yöneticinin konuşmasındaki görüşlerdir, yayımlanmış bir düzenleme değil. Seismic'in Japonya Merkez Bankası ile ilişkisi yok.",
+        "source": "The Block",
+        "date": "2026-11-27",
+        "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059"
       }
     ]
   },
   "news": [
+    {
+      "date": "2026-11-28",
+      "source": "Crypto Briefing",
+      "kind": "Bankalar",
+      "title": "BNB Chain, Woori Bank ve BPN'in sınır ötesi stablecoin ödemeleri için pilot planladığı bildirildi",
+      "summary": "Bloomingbit'in 28 Kasım tarihli haberine göre BNB Chain, Güney Koreli Woori Bank ve Better Payment Network (BPN) ile sınır ötesi stablecoin ödemeleri için bir pilot proje yürüteceğini açıkladı; ilk aşamada Güney Kore–Brezilya ve Güney Kore–Hong Kong arasındaki ödemeler denenecek. Pilotun takvimi ve hangi stablecoin'lerin kullanılacağı açıklanmadı. Crypto Briefing ise planın bir X gönderisiyle ortaya çıktığını, yayın anında Woori Bank veya BPN'den resmi bir açıklama bulunmadığını ve koşulların, işlem sınırlarının yayımlanmadığını belirtiyor. Aynı habere göre Woori Bank, Temmuz 2026'da Coupang ile Tempo zincirinde won stablecoin'iyle bir kavram kanıtlama çalışması yapmıştı.",
+      "relevance": "Düzenlenen bir bankanın stablecoin'i sınır ötesi ödeme koridorlarında denemesi, Seismic'in fintech ve neobank'lara sağladığı stablecoin tabanlı ödeme altyapısıyla aynı konu alanında. Bu, ayrıntıları açıklanmamış bir pilot planıdır; Woori Bank ve BPN'den resmi doğrulama haberin yayımlandığı sırada yoktu. Seismic'in BNB Chain, Woori Bank veya BPN ile açıklanmış bir ilişkisi yok.",
+      "url": "https://cryptobriefing.com/bnb-chain-woori-bank-bpn-stablecoin-pilot/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28070543/library-bnb-chain-woori-bank-and-bpn-reportedly-plan-cross-borde-800x450.jpg"
+    },
     {
       "date": "2026-11-28",
       "source": "Blockchain Reporter (Binance duyurusundan)",
@@ -833,7 +842,7 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.233"
+        "followers": "9.234"
       },
       {
         "handle": "xealistt",
@@ -845,13 +854,13 @@ window.SEISMIC_PULSE = {
         "handle": "NoxxW3",
         "name": "Noxx",
         "role": "Topluluk yöneticisi",
-        "followers": "4.069"
+        "followers": "4.068"
       },
       {
         "handle": "heathcliff_eth",
         "name": "Heathcliff",
         "role": "Topluluk yöneticisi",
-        "followers": "3.190"
+        "followers": "3.189"
       }
     ],
     "posts": [
@@ -964,8 +973,8 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-28T20:38:00Z",
-    "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–27 Kasım arasında ana dallara yeni commit düşmedi.",
+    "checkedAt": "2026-11-28T22:38:53Z",
+    "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–28 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
         "name": "seismic-reth",
