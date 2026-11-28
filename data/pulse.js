@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-28T14:36:00Z",
+  "updatedAt": "2026-11-28T16:37:00Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -91,6 +91,26 @@ window.SEISMIC_PULSE = {
   "news": [
     {
       "date": "2026-11-28",
+      "source": "Blockchain Reporter (Binance duyurusundan)",
+      "kind": "Pazar",
+      "title": "Binance, kullanıcı koruma fonu SAFU'daki 7.500 BTC'yi 500 milyon USDC ile değiştiriyor",
+      "summary": "Binance, 28 Kasım'da yayımladığı duyuruda Secure Asset Fund for Users (SAFU) fonundaki 7.500 BTC'nin kendi hazine hesabına döneceğini, karşılığında fona kendi hazinesinden 500 milyon USDC ekleneceğini açıkladı. Şirket bunun bir satış değil iç aktarım olduğunu ve piyasada BTC satılmayacağını belirtti; gerekçe olarak bir düzenleme gerekliliğini ve daha büyük stablecoin payının fonu daha istikrarlı ve hemen kullanılabilir kılmasını gösterdi. Blockchain Reporter'a göre duyuruda düzenleyicinin adı, ülke ya da kural belirtilmiyor; 7.500 BTC'lik aktarım aynı gün 09.33 UTC'de zincirde onaylandı. Duyuruya göre fonu ADGM'de düzenlenen Nest Clearing and Custody Limited tutuyor.",
+      "relevance": "Büyük bir borsanın kullanıcı koruma rezervini stablecoin'e çevirmesi, stablecoin'lerin hemen kullanılabilir dolar olarak kurumsal rezervlerdeki rolünü gösteriyor; Seismic'in fintech ve neobank'lara sağladığı altyapı da stablecoin bakiyeleri üzerine kurulu. Hangi düzenleme gerekliliğinin söz konusu olduğu açıklanmadı. Seismic'in Binance veya Circle ile açıklanmış bir ilişkisi yok.",
+      "url": "https://blockchainreporter.net/binance-safu-7500-btc-500m-usdc/",
+      "image": "https://blockchainreporter.net/wp-content/uploads/2026/08/binance12.webp"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Crypto Briefing",
+      "kind": "Pazar",
+      "title": "Ripple'ın stablecoin'i RLUSD'nin dolaşımdaki arzı 2,87 milyar dolarla rekor kırdı",
+      "summary": "Crypto Briefing'e göre Ripple'ın dolar karşılıklı stablecoin'i RLUSD'nin dolaşımdaki arzı 21 Kasım'da yaklaşık 2,87 milyar dolarla en yüksek düzeyine çıktı ve o sırada yaklaşık 2,85 milyar dolarda olan USD1'i geçti. Sınırlı itfalarla arz 28 Kasım'da yaklaşık 2,82 milyar dolara indi. Arzın yaklaşık 2,07 milyar doları Ethereum'da, 733–761 milyon doları XRP Ledger'da duruyor. Habere göre RLUSD bu süre boyunca 1 dolarlık sabitini korudu; Ripple 1.700'den fazla kurumsal müşterisi olduğunu bildiriyor ve RLUSD'nin sınır ötesi ödemelerdeki rolünü büyütmeye çalışıyor.",
+      "relevance": "Toplam stablecoin arzının gerilediği bir ayda ödeme odaklı bir stablecoin'in rekor arza ulaşması, stablecoin talebinin nereden geldiği tartışmasına bir veri ekliyor; Seismic de fintech ve neobank'lara stablecoin tabanlı ödeme altyapısı sağlıyor. Seismic'in Ripple veya RLUSD ile açıklanmış bir ilişkisi yok. Rakamlar yayın anına aittir ve bu bir yatırım değerlendirmesi değildir.",
+      "url": "https://cryptobriefing.com/ripple-rlusd-record-supply-xrp-below-1/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28061830/library-ripple-s-rlusd-stablecoin-hits-record-supply-as-xrp-slip-800x450.jpg"
+    },
+    {
+      "date": "2026-11-28",
       "source": "Binance basın bülteni (PR Newswire)",
       "kind": "Ödemeler",
       "title": "Binance Pay, DK Bank ve Tether, Bhutan'daki işyerlerinde stablecoin ödemelerini yaymak için mutabakat zaptı imzaladı",
@@ -116,6 +136,15 @@ window.SEISMIC_PULSE = {
       "summary": "Habere göre sigorta brokeri Aon, 27 Kasım'da paylaştığı bir videoda Solana üzerinde iki sigorta priminin stablecoin ile ödendiğini, Ethereum'daki işlemle birlikte toplamın üçe çıktığını duyurdu. Mart ayındaki pilot Coinbase ve Paxos ile yapılmış, Ethereum'da USDC, Solana'da PayPal USD kullanılmıştı. Aon son işlemin tutarını, müşterisini, hangi stablecoin'in kullanıldığını ve tarihini açıklamadı.",
       "relevance": "Stablecoin'lerin alım-satım dışında, şirketler arası sıradan ödemelerde kullanıldığını gösteren bir örnek. Seismic'in bu işlemle bir ilişkisi yok; bağlantı yalnızca stablecoin ödeme altyapısı konusunun ortak olması. Ayrıntıların çoğu açıklanmadığı için haber sınırlı bilgiye dayanıyor.",
       "url": "https://thecurrencyanalytics.com/stable-coins/aon-settles-third-stablecoin-insurance-premium-solana-311249"
+    },
+    {
+      "date": "2026-11-27",
+      "source": "crypto.news (Arkham duyurusundan)",
+      "kind": "Gizlilik",
+      "title": "Arkham, Wasabi ve Samourai karıştırıcılarından geçen 826 milyon dolarlık Bitcoin için izleme sayfaları açtı",
+      "summary": "Zincir analizi şirketi Arkham, 27 Kasım'da Bitcoin karıştırma hizmetleri Wasabi CoinJoin ve Samourai Whirlpool için izleme sayfaları yayımladı. Şirkete göre daha önce karıştırılmış çıktılarda 13.892,04 BTC (825,84 milyon dolar) duruyor: 9.041,54 BTC Wasabi'de, 4.850,5 BTC Samourai'de. Sayfalar karıştırma turlarını, bu turları fonlayan adresleri ve karıştırılmış coin'lerin sonradan nerede harcandığını gösteriyor; işaretlenen yatırmalar arasında Bitget saldırganına atfedilen 3.966 BTC ve Lazarus Group'a atfedilen 894 BTC var. crypto.news'e göre Arkham, tek tek yatırmaları çekimlerle eşleştirmedeki doğruluğa dair bir rakam vermedi.",
+      "relevance": "Herkese açık bir zincirde gizliliğin sonradan eklenen karıştırma araçlarıyla sağlanmasının ne ölçüde izlenebilir kaldığını gösteren bir örnek. Seismic farklı bir yol izliyor: verinin TEE içinde şifreli işlendiği kendi zincirini kuruyor ve fintech şirketlerinin uyum yükümlülüklerini gözetiyor. Arkham'ın karışımı çözebildiği gösterilmiş değil; yayımlanmış bir doğruluk oranı yok. Seismic'in Arkham, Wasabi veya Samourai ile bir ilişkisi yok.",
+      "url": "https://crypto.news/arkham-bitcoin-mixer-tracking/"
     },
     {
       "date": "2026-11-27",
@@ -816,7 +845,7 @@ window.SEISMIC_PULSE = {
         "handle": "NoxxW3",
         "name": "Noxx",
         "role": "Topluluk yöneticisi",
-        "followers": "4.072"
+        "followers": "4.071"
       },
       {
         "handle": "heathcliff_eth",
@@ -935,7 +964,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-28T14:36:00Z",
+    "checkedAt": "2026-11-28T16:37:00Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–27 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
