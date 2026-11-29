@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-29T04:37:09Z",
+  "updatedAt": "2026-11-29T06:38:26Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,15 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-28",
+      "source": "Crypto Briefing",
+      "kind": "Pazar",
+      "title": "Justin Sun, World Liberty Financial'ı yatırımcı dolandırıcılığıyla suçladı; WLFI ve USD1'in borsalardan çıkarılmasını istedi",
+      "summary": "Crypto Briefing'e göre Tron'un kurucusu Justin Sun, 28 Kasım'da World Liberty Financial'ı yatırımcı dolandırıcılığıyla suçladı; borsaları WLFI token'ını ve USD1 stablecoin'ini listeden çıkarmaya, düzenleyicileri de harekete geçmeye çağırdı. Sun, projenin içeriden döngüsel borçlanma yaptığını ve varlıkları yetkisiz biçimde dondurduğunu öne sürüyor; habere göre yaklaşık 45 milyon dolar yatırdığı WLFI token'ları Eylül 2025'ten beri dondurulmuş durumda. Taraflar zaten mahkemede: Sun Nisan 2026'da dava açmış, World Liberty Financial da Mayıs 2026'da hakaret davasıyla karşılık vermişti. Haberin yayımlandığı sırada çağrıya uyduğu doğrulanan bir borsa yoktu. Panic Drop bültenine göre World Liberty Financial, USD1'in 1'e 1 karşılıklı ve itfa edilebilir olduğunu savunuyor.",
+      "relevance": "USD1'in 1 doların altına inmesinin devamı niteliğinde: bir stablecoin'e duyulan güvenin, ihraççı çevresindeki anlaşmazlıklardan nasıl etkilenebildiğini gösteriyor; stablecoin üzerine ödeme altyapısı kuranlar için ihraççı riski konusunu gündemde tutuyor. Bunlar süren bir hukuki anlaşmazlığın taraflarından birinin iddialarıdır, kanıtlanmış bulgular değil. Seismic'in Justin Sun, USD1 veya World Liberty Financial ile açıklanmış bir ilişkisi yok; bu bir yatırım değerlendirmesi değildir.",
+      "url": "https://cryptobriefing.com/justin-sun-accuses-world-liberty-financial-fraud/"
+    },
     {
       "date": "2026-11-28",
       "source": "Crypto Briefing",
@@ -752,7 +761,7 @@ window.SEISMIC_PULSE = {
         "channel": "Octopus Fintech Hub",
         "title": "Why Banks Say No to Stablecoin Startups — and How Seismic Got a Yes",
         "duration": "29:59",
-        "views": 941,
+        "views": 942,
         "summary": "Bankaları neyin ikna ettiği, Seismic'in köprü yerine neden kendi zincirini kurduğu ve uyumun neden mühendislik problemi olduğu."
       },
       {
@@ -842,7 +851,7 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.233"
+        "followers": "9.234"
       },
       {
         "handle": "xealistt",
@@ -973,7 +982,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-29T04:37:09Z",
+    "checkedAt": "2026-11-29T06:38:26Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–28 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
