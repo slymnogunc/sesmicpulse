@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-29T20:37:46Z",
+  "updatedAt": "2026-11-29T22:39:23Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -35,9 +35,46 @@ window.SEISMIC_PULSE = {
     }
   ],
   "mindshare": {
-    "date": "2026-11-29",
-    "note": "Son 48 saatin Seismic ile ilişkili gelişmelerinden beş konu. Doğrudan Seismic kaynaklı yeni bir duyuru yok; konular 27–28 Kasım haberlerinden seçildi. Her konuda haberin ne olduğu ve Seismic'e nasıl bağlandığı yazıyor; içeriği kendi sesinle sen yazarsın.",
+    "date": "2026-11-30",
+    "note": "Son 48 saatin Seismic ile ilişkili gelişmelerinden beş konu. Doğrudan Seismic kaynaklı yeni bir duyuru yok; konular 28–29 Kasım haberlerinden seçildi. Her konuda haberin ne olduğu ve Seismic'e nasıl bağlandığı yazıyor; içeriği kendi sesinle sen yazarsın.",
     "topics": [
+      {
+        "id": "wlfi-usd1-redemptions",
+        "category": "Pazar",
+        "title": "World Liberty Financial, WLFI teminatlı borcunu azaltmak için yaklaşık 20 milyon dolarlık ETH ve mETH sattı",
+        "angle": "World Liberty Financial, 27–28 Kasım'da yaklaşık 20 milyon dolarlık ETH ve mETH satıp WLFI teminatlı borcunu azalttı ve USD1 rezervlerinin ayrı tutulduğunu açıkladı. Aynı saatlerde 110 milyon doları aşan USD1 itfa edildi ve fiyat yeniden 1 dolara yaklaştı. Seismic bağlantısı: bir stablecoin'e duyulan güvenin, arkasındaki projenin borç pozisyonundan nasıl etkilenebildiğini ve itfa düzeninin baskı altında nasıl çalıştığını gösteriyor; stablecoin üzerine ödeme altyapısı kuranlar için ihraççı riski konusu. Dikkat: rakamlar yayın anına ait tahminler, fiyatlar hızla değişiyor; bu bir yatırım değerlendirmesi değildir. Seismic'in USD1 veya World Liberty Financial ile ilişkisi yok.",
+        "source": "Crypto Briefing",
+        "date": "2026-11-28",
+        "url": "https://cryptobriefing.com/world-liberty-financial-sells-eth-repay-debt/",
+        "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28190506/library-world-liberty-financial-sells-eth-and-meth-to-repay-debt-800x450.jpg"
+      },
+      {
+        "id": "tether-stake-ft",
+        "category": "Uyum",
+        "title": "Financial Times: Rus girişim sermayedarı Vitaly Bezrodnykh'in Tether'de milyarlarca dolarlık payı var",
+        "angle": "Financial Times, kaynaklara dayanarak Rus girişim sermayedarı Vitaly Bezrodnykh'in Tether'de milyarlarca dolarlık payı olduğunu yazdı; Tether hissedarlarını açıklamıyor. Seismic bağlantısı: stablecoin'i ödeme altyapısında kullanan fintech'ler ve bankalar için ihraççı şeffaflığı ve yaptırım uyumu konusu. Dikkat: bu, kaynaklara dayanan bir gazete haberidir, Tether'in doğrulaması değildir ve bir kural ihlali saptandığı anlamına gelmez. Seismic'in Tether ile ilişkisi yok.",
+        "source": "Bitcoin.com News (Financial Times'tan)",
+        "date": "2026-11-29",
+        "url": "https://news.bitcoin.com/stablecoins/report-links-russian-billionaire-to-multibillion-tether-stake/"
+      },
+      {
+        "id": "binance-brasil-fx",
+        "category": "Düzenleme",
+        "title": "Binance Brasil, Brezilya Merkez Bankası'ndan döviz aracılığı lisansı aldı",
+        "angle": "Brezilya Merkez Bankası, Binance Brasil'e döviz aracılığı lisansı verdi; şirket yöneticisi bunun uluslararası sanal varlık transferlerindeki sınırı 100 bin dolardan 500 bin dolara çıkarabileceğini söyledi. Seismic bağlantısı: sınır ötesi stablecoin ödemelerinde lisans yapısının belirleyici olduğunu gösteriyor; Seismic'in fintech ve neobank'lara sağladığı ödeme altyapısıyla aynı alan. Dikkat: daha yüksek sınır için tarih verilmedi; ayrı bir lisans başvurusu hâlâ inceleniyor. Seismic'in Binance ile ilişkisi yok.",
+        "source": "crypto.news (Binance duyurusundan)",
+        "date": "2026-11-28",
+        "url": "https://crypto.news/binance-brazil-forex-license/"
+      },
+      {
+        "id": "aon-stablecoin-premiums",
+        "category": "Kurumsal",
+        "title": "Aon, Solana üzerinde iki sigorta primini stablecoin ile tahsil ettiğini açıkladı",
+        "angle": "Sigorta brokeri Aon, 27 Kasım'da paylaştığı videoda Solana üzerinde iki sigorta priminin stablecoin ile ödendiğini duyurdu. Seismic bağlantısı: stablecoin'lerin alım-satım dışında, şirketler arası sıradan ödemelerde kullanıldığına örnek; Seismic'in çalıştığı ödeme altyapısı alanıyla aynı konu. Dikkat: Aon tutarı, müşteriyi ve hangi stablecoin'in kullanıldığını açıklamadı; haber sınırlı bilgiye dayanıyor. Seismic'in bu işlemle ilişkisi yok.",
+        "source": "The Currency Analytics (Aon videosundan)",
+        "date": "2026-11-28",
+        "url": "https://thecurrencyanalytics.com/stable-coins/aon-settles-third-stablecoin-insurance-premium-solana-311249"
+      },
       {
         "id": "bnbchain-woori-bpn",
         "category": "Bankalar",
@@ -47,47 +84,38 @@ window.SEISMIC_PULSE = {
         "date": "2026-11-28",
         "url": "https://cryptobriefing.com/bnb-chain-woori-bank-bpn-stablecoin-pilot/",
         "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28070543/library-bnb-chain-woori-bank-and-bpn-reportedly-plan-cross-borde-800x450.jpg"
-      },
-      {
-        "id": "binance-pay-bhutan",
-        "category": "Ödemeler",
-        "title": "Binance Pay, DK Bank ve Tether, Bhutan'daki işyerlerinde stablecoin ödemelerini yaymak için mutabakat zaptı imzaladı",
-        "angle": "Binance Pay, DK Bank ve Tether 28 Kasım'da, Bhutan'daki işyerlerine USDT ile başlayarak stablecoin ödemelerini getirmek için mutabakat zaptı imzaladı; mevcut ağda 3.700'den fazla işyeri ödemeyi Bhutan ngultrumu olarak alıyor. Seismic bağlantısı: müşterinin stablecoin ile ödediği, işyerinin yerel para birimiyle tahsil ettiği model, Seismic'in çalıştığı stablecoin ödeme altyapısı alanında. Dikkat: mutabakat zaptı bağlayıcı değil, başlangıç tarihi kesinleşmedi. Seismic'in Binance Pay, DK Bank veya Tether ile açıklanmış bir ilişkisi yok.",
-        "source": "Binance basın bülteni (PR Newswire)",
-        "date": "2026-11-28",
-        "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html"
-      },
-      {
-        "id": "usd1-depeg",
-        "category": "Pazar",
-        "title": "World Liberty Financial'ın stablecoin'i USD1, WLFI'daki sert düşüş sırasında 1 doların altına indi",
-        "angle": "World Liberty Financial'ın stablecoin'i USD1, 28 Kasım'da WLFI token'ındaki sert düşüş sırasında borsalarda 0,94–0,96 dolar aralığına indi, sonra yeniden 1 dolara yaklaştı. Seismic bağlantısı: olay, bir stablecoin'in itfa düzeninin baskı altında nasıl davrandığını gösteriyor; stablecoin üzerine ödeme altyapısı kuran herkes için ihraççı riski konusu. Dikkat: fiyatlar hızla değişiyor, rakamlar haberin yayın anına ait; bu bir yatırım değerlendirmesi değildir. Seismic'in USD1 veya World Liberty Financial ile ilişkisi yok.",
-        "source": "Crypto Briefing",
-        "date": "2026-11-28",
-        "url": "https://cryptobriefing.com/trump-usd1-stablecoin-depegs-dollar/",
-        "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28022811/library-trump-family-s-usd1-stablecoin-slips-below-its-dollar-pe-800x450.jpg"
-      },
-      {
-        "id": "ecb-hernandez-de-cos",
-        "category": "Bankalar",
-        "title": "Avrupa Merkez Bankası başkanlığına aday gösterilen Hernández de Cos, stablecoin yerine token'laştırılmış banka mevduatını öne çıkarıyor",
-        "angle": "Avrupa Birliği Zirvesi 26 Kasım'da Pablo Hernández de Cos'u Avrupa Merkez Bankası başkanlığına aday gösterdi; CoinDesk'in derlemesine göre aday, stablecoin'ler yerine token'laştırılmış banka mevduatını destekliyor. Seismic bağlantısı: avro bölgesinde stablecoin'lere nasıl bakılacağı, Avrupa'da stablecoin tabanlı hesap ve ödeme sunan fintech ve neobank'ların düzenleyici ortamını etkiliyor. Dikkat: bu bir adaylıktır, atama kesinleşmedi; aktarılanlar adayın önceki açıklamalarıdır, yeni bir politika kararı değil. Seismic'in Avrupa Merkez Bankası ile ilişkisi yok.",
-        "source": "CoinDesk",
-        "date": "2026-11-27",
-        "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
-      },
-      {
-        "id": "boj-reserve-rules",
-        "category": "Düzenleme",
-        "title": "Japonya Merkez Bankası yöneticisi: stablecoin'lerin karşılık varlıkları sıkı kurallara bağlanmalı",
-        "angle": "Japonya Merkez Bankası İcra Direktörü Kazushige Kamiyama 27 Kasım'da Tokyo'daki bir IMF seminerinde, stablecoin'lerin karşılık varlıklarının ve işleyişinin sıkı denetlenmesi ve merkez bankası parasıyla bağlantısının bilinçli tasarlanması gerektiğini söyledi. Seismic bağlantısı: karşılık ve işleyiş kuralları, stablecoin ile çalışan her altyapı sağlayıcısının uyacağı çerçeveyi belirliyor. Dikkat: bunlar bir yöneticinin konuşmasındaki görüşlerdir, yayımlanmış bir düzenleme değil. Seismic'in Japonya Merkez Bankası ile ilişkisi yok.",
-        "source": "The Block",
-        "date": "2026-11-27",
-        "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059"
       }
     ]
   },
   "news": [
+    {
+      "date": "2026-11-29",
+      "source": "Bitcoin.com News (Financial Times'tan)",
+      "kind": "Uyum",
+      "title": "Financial Times: Rus girişim sermayedarı Vitaly Bezrodnykh'in Tether'de milyarlarca dolarlık payı var",
+      "summary": "Bitcoin.com News'ün aktardığına göre Financial Times, konuya yakın kaynaklara dayanarak Rus girişim sermayedarı Vitaly Bezrodnykh'in USDT'nin ihraççısı Tether'de milyarlarca dolar değerinde bir paya sahip olduğunu yazdı. Tether hissedarlarını açıklamıyor. Habere göre Bezrodnykh 2012'ye kadar, bugün yaptırım listesinde olan Kaspersky Lab'in de hissedarıydı; bu bağ, USDT'nin yaptırımları aşmak için kullanılabileceği yönünde kaygılara yol açtı. Tether ise ABD kolluk kuvvetleriyle iş birliğini ve İran bağlantılı 550 milyon dolarlık USDT'yi dondurduğunu vurguluyor.",
+      "relevance": "En büyük stablecoin ihraççısının ortaklık yapısının ne kadar az bilindiğini hatırlatıyor; stablecoin'i ödeme altyapısında kullanan fintech'ler ve bankalar için ihraççı şeffaflığı ve yaptırım uyumu konusu. Bu, kaynaklara dayanan bir gazete haberidir; Tether'in resmi bir açıklaması ya da doğrulaması değildir ve bir kural ihlali saptandığı anlamına gelmez. Seismic'in Tether veya haberde adı geçen kişiyle açıklanmış bir ilişkisi yok.",
+      "url": "https://news.bitcoin.com/stablecoins/report-links-russian-billionaire-to-multibillion-tether-stake/"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Crypto Briefing",
+      "kind": "Pazar",
+      "title": "World Liberty Financial, WLFI teminatlı borcunu azaltmak için yaklaşık 20 milyon dolarlık ETH ve mETH sattı",
+      "summary": "Crypto Briefing'e göre World Liberty Financial, 27–28 Kasım'da hazinesinden yaklaşık 20 milyon dolarlık ETH ve mETH sattı; geliri Dolomite kredi protokolündeki borçlarına yatırdı, üç borç pozisyonundan birini kapattı, diğer ikisini küçülttü. Habere göre WLFI teminatının tasfiye fiyatı 0,02 doların üstünden yaklaşık 0,0063 dolara indi; kalan yaklaşık 21,5 milyon dolarlık USD1 borcu yaklaşık 5 milyar WLFI ile teminatlandırılıyor ve ETH satışındaki zarar yaklaşık 19,3 milyon dolar olarak tahmin ediliyor. Proje, USD1'in 1'e 1 karşılıklı olduğunu, rezervlerin Fidelity'de ayrı tutulduğunu ve hazine işlemlerinden etkilenmediğini açıkladı. Crypto Briefing'in ayrı bir haberine göre sabitin bozulduğu 24 saatte Ethereum'da 110 milyon doları aşan USD1 itfa edildi, itfaları BitGo işledi ve fiyat yaklaşık 0,99 dolara döndü.",
+      "relevance": "USD1'in 1 doların altına inmesinin devamı: stablecoin'in arkasındaki projenin borç pozisyonu, karşılıkları ayrı tutulan bir stablecoin'in borsa fiyatını da baskılayabildi; itfa düzeni çalışınca fiyat toparlandı. Stablecoin üzerine ödeme altyapısı kuranlar için ihraççı ve itfa riski konusunu gündemde tutuyor. Seismic'in USD1, World Liberty Financial veya Dolomite ile açıklanmış bir ilişkisi yok. Rakamlar haberin yayın anına ait tahminlerdir; bu bir yatırım değerlendirmesi değildir.",
+      "url": "https://cryptobriefing.com/world-liberty-financial-sells-eth-repay-debt/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28190506/library-world-liberty-financial-sells-eth-and-meth-to-repay-debt-800x450.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "crypto.news (Binance duyurusundan)",
+      "kind": "Düzenleme",
+      "title": "Binance Brasil, Brezilya Merkez Bankası'ndan döviz aracılığı lisansı aldı",
+      "summary": "crypto.news'e göre Brezilya Merkez Bankası, 23 Kasım'da verip 24 Kasım'da Resmî Gazete'de yayımladığı kararla Binance Brasil Corretora de Câmbio e Valores Mobiliários'a döviz piyasasında faaliyet izni verdi; bu, şirketin ülkedeki üçüncü izni. Binance'in Brezilya genel müdürü Thiago Sarandy, iznin uluslararası sanal varlık transferlerindeki işlem sınırını 100 bin dolardan 500 bin dolara çıkarmayı mümkün kılabileceğini söyledi; ne zaman uygulanacağına dair tarih vermedi. Binance'in ayrı bir kuruluş üzerinden yaptığı sanal varlık hizmet sağlayıcı lisansı başvurusu ise hâlâ inceleniyor.",
+      "relevance": "Brezilya'da sınır ötesi kripto ve stablecoin transferlerinin döviz mevzuatına bağlandığını gösteriyor: daha yüksek sınırlar için döviz lisansı gerekiyor. Sınır ötesi stablecoin ödemeleri kuran fintech ve neobank'lar için lisans yapısının önemine örnek. Daha yüksek sınır henüz uygulanmıyor; bu, yöneticinin ileriye dönük bir açıklamasıdır. Seismic'in Binance ile açıklanmış bir ilişkisi yok.",
+      "url": "https://crypto.news/binance-brazil-forex-license/"
+    },
     {
       "date": "2026-11-28",
       "source": "Crypto Briefing",
@@ -761,7 +789,7 @@ window.SEISMIC_PULSE = {
         "channel": "Octopus Fintech Hub",
         "title": "Why Banks Say No to Stablecoin Startups — and How Seismic Got a Yes",
         "duration": "29:59",
-        "views": 948,
+        "views": 949,
         "summary": "Bankaları neyin ikna ettiği, Seismic'in köprü yerine neden kendi zincirini kurduğu ve uyumun neden mühendislik problemi olduğu."
       },
       {
@@ -857,19 +885,19 @@ window.SEISMIC_PULSE = {
         "handle": "xealistt",
         "name": "Xealist",
         "role": "Topluluk yöneticisi",
-        "followers": "3.661"
+        "followers": "3.660"
       },
       {
         "handle": "NoxxW3",
         "name": "Noxx",
         "role": "Topluluk yöneticisi",
-        "followers": "4.068"
+        "followers": "4.067"
       },
       {
         "handle": "heathcliff_eth",
         "name": "Heathcliff",
         "role": "Topluluk yöneticisi",
-        "followers": "3.187"
+        "followers": "3.186"
       }
     ],
     "posts": [
@@ -931,7 +959,7 @@ window.SEISMIC_PULSE = {
         "summary": "Testnet; fintech girişimleri, düzenlenen kurumlar ve yerel yönetimlerden oluşan 30 finansal hizmet şirketiyle birlikte geliştirildi.",
         "url": "https://x.com/SeismicSys/status/2054566547255898360",
         "likes": 1000,
-        "reposts": 766,
+        "reposts": 765,
         "views": "344 B"
       },
       {
@@ -948,8 +976,8 @@ window.SEISMIC_PULSE = {
         "title": "Sedona: Seismic üzerine kurulu, alım-satım odaklı neobank",
         "summary": "Gizli işlemler, otomatik yönetilen getiri ve kart harcaması tek uygulamada.",
         "url": "https://x.com/SeismicSys/status/2049170722661036163",
-        "likes": 696,
-        "reposts": 358,
+        "likes": 697,
+        "reposts": 357,
         "views": "93 B"
       },
       {
@@ -982,8 +1010,8 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-29T20:37:46Z",
-    "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–28 Kasım arasında ana dallara yeni commit düşmedi.",
+    "checkedAt": "2026-11-29T22:39:23Z",
+    "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–29 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
         "name": "seismic-reth",
