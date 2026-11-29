@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-29T06:38:26Z",
+  "updatedAt": "2026-11-29T08:36:53Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -863,13 +863,13 @@ window.SEISMIC_PULSE = {
         "handle": "NoxxW3",
         "name": "Noxx",
         "role": "Topluluk yöneticisi",
-        "followers": "4.068"
+        "followers": "4.067"
       },
       {
         "handle": "heathcliff_eth",
         "name": "Heathcliff",
         "role": "Topluluk yöneticisi",
-        "followers": "3.187"
+        "followers": "3.186"
       }
     ],
     "posts": [
@@ -982,7 +982,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-29T06:38:26Z",
+    "checkedAt": "2026-11-29T08:36:53Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–28 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
