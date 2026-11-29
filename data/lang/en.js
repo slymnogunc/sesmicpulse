@@ -389,7 +389,7 @@ window.SEISMIC_LANG["en"] = {
   "Resmi hesap": "Official account",
   "Kurucu": "Founder",
   "Topluluk yöneticisi": "Community manager",
-  "9.236": "9,236",
+  "9.238": "9,238",
   "3.661": "3,661",
   "4.068": "4,068",
   "3.187": "3,187",
