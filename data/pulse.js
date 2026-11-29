@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-29T08:36:53Z",
+  "updatedAt": "2026-11-29T12:38:12Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -761,7 +761,7 @@ window.SEISMIC_PULSE = {
         "channel": "Octopus Fintech Hub",
         "title": "Why Banks Say No to Stablecoin Startups — and How Seismic Got a Yes",
         "duration": "29:59",
-        "views": 942,
+        "views": 943,
         "summary": "Bankaları neyin ikna ettiği, Seismic'in köprü yerine neden kendi zincirini kurduğu ve uyumun neden mühendislik problemi olduğu."
       },
       {
@@ -851,13 +851,13 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.234"
+        "followers": "9.235"
       },
       {
         "handle": "xealistt",
         "name": "Xealist",
         "role": "Topluluk yöneticisi",
-        "followers": "3.662"
+        "followers": "3.660"
       },
       {
         "handle": "NoxxW3",
@@ -887,7 +887,7 @@ window.SEISMIC_PULSE = {
         "title": "Seismic artık Reah'ın bankacılık altyapısını sağlıyor",
         "summary": "Reah, Güneydoğu Asya'daki KOBİ'lere fiat ve stablecoin hazinesi, global kartlar ve yerel ödeme hatlarını tek platformda sunuyor.",
         "url": "https://x.com/SeismicSys/status/2082850036761731506",
-        "likes": 559,
+        "likes": 560,
         "reposts": 337,
         "views": "78 B",
         "pinned": true
@@ -982,7 +982,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-29T08:36:53Z",
+    "checkedAt": "2026-11-29T12:38:12Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–28 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
