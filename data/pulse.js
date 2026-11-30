@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-30T10:37:13Z",
+  "updatedAt": "2026-11-30T12:37:11Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,26 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "source": "TokenPost (DWF Labs verisi)",
+      "kind": "Pazar",
+      "title": "DWF Labs: stablecoin ödemeleri büyürken kripto token fonlaması geriledi",
+      "summary": "TokenPost'un aktardığına göre DWF Labs, 2026'da büyük kripto varlık fiyatları ve token satışları zayıflarken stablecoin ödemelerinin, token'laştırılmış varlıkların ve tahmin piyasalarının 2027'ye doğru büyümeyi sürdürmesini bekliyor. Verilen rakamlara göre düzeltilmiş stablecoin transfer hacmi Ocak–Ekim döneminde 2,7 trilyon dolar oldu, yalnızca Ekim ayında 347 milyar dolarla rekor kırdı; stablecoin bağlantılı kart harcaması ilk on ayda 9,3 milyar dolara ulaşarak 2025 toplamının 3,3 katına çıktı. Aynı dönemde token satışlarıyla toplanan para 2,5 milyar dolardan 400 milyon dolara geriledi.",
+      "relevance": "Stablecoin'in ödeme ve kart harcaması tarafındaki kullanımının piyasa düşerken de büyüdüğünü öne süren bir veri seti; Seismic'in fintech ve neobank'lara sunduğu stablecoin ödeme ve kart altyapısının faaliyet gösterdiği alan. Dikkat: rakamlar ve beklentiler DWF Labs'e ait; haberde verilerin hangi rapordan ve hangi kaynaktan geldiği belirtilmiyor, 2027'ye ilişkin kısım bir tahmindir. Bu bir yatırım değerlendirmesi değildir. Seismic'in DWF Labs ile ilişkisi yok; kaynakta Seismic geçmiyor.",
+      "url": "https://www.tokenpost.com/news/business/65083",
+      "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/8b6d4854aafa92f401a27dba4f69694c4003a15cc2ac1eca21a20e8a0653d5be.webp"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Bloomingbit (Solana'nın X gönderisinden)",
+      "kind": "Ödemeler",
+      "title": "Solana: haftalık stablecoin transferi sayısı bir yılda iki katına çıkarak 114 milyona ulaştı",
+      "summary": "Solana'nın X hesabından paylaşılan verilere göre ağdaki stablecoin transferlerinin haftalık sayısı 114 milyona çıktı; bir yıl önce bu sayı 58 milyondu. Aylık stablecoin gönderen adres sayısı da 4,6 milyondan 8,3 milyona yükseldi. Solana bu artışı ağın ödeme ve para transferinde daha yaygın kullanılmasına bağlıyor.",
+      "relevance": "Stablecoin'lerin ödeme ve para transferi için kullanımının büyüdüğüne işaret eden bir ağ verisi; Seismic'in stablecoin ödeme altyapısıyla hedeflediği kullanım alanı. Dikkat: rakamlar Solana'nın kendi paylaşımıdır, bağımsız bir veri seti değildir; transfer sayısı gerçek ödeme hacmini tek başına göstermez. Seismic kendi zincirini işletiyor; Solana ile ilişkisi yok ve kaynakta Seismic geçmiyor.",
+      "url": "https://en.bloomingbit.io/feed/news/125507",
+      "image": "https://media.bloomingbit.io/news/27edcb6d-f10e-409c-83e5-c3a3125031e2.webp"
+    },
     {
       "date": "2026-11-30",
       "source": "The Crypto Times (ED açıklamasından)",
@@ -1096,7 +1116,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-30T10:37:13Z",
+    "checkedAt": "2026-11-30T12:37:11Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
