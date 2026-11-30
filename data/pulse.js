@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-30T04:37:40Z",
+  "updatedAt": "2026-11-30T06:37:23Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -124,6 +124,16 @@ window.SEISMIC_PULSE = {
       "summary": "Bitcoin.com News'ün aktardığına göre Financial Times, konuya yakın kaynaklara dayanarak Rus girişim sermayedarı Vitaly Bezrodnykh'in USDT'nin ihraççısı Tether'de milyarlarca dolar değerinde bir paya sahip olduğunu yazdı. Tether hissedarlarını açıklamıyor. Habere göre Bezrodnykh 2012'ye kadar, bugün yaptırım listesinde olan Kaspersky Lab'in de hissedarıydı; bu bağ, USDT'nin yaptırımları aşmak için kullanılabileceği yönünde kaygılara yol açtı. Tether ise ABD kolluk kuvvetleriyle iş birliğini ve İran bağlantılı 550 milyon dolarlık USDT'yi dondurduğunu vurguluyor.",
       "relevance": "En büyük stablecoin ihraççısının ortaklık yapısının ne kadar az bilindiğini hatırlatıyor; stablecoin'i ödeme altyapısında kullanan fintech'ler ve bankalar için ihraççı şeffaflığı ve yaptırım uyumu konusu. Bu, kaynaklara dayanan bir gazete haberidir; Tether'in resmi bir açıklaması ya da doğrulaması değildir ve bir kural ihlali saptandığı anlamına gelmez. Seismic'in Tether veya haberde adı geçen kişiyle açıklanmış bir ilişkisi yok.",
       "url": "https://news.bitcoin.com/stablecoins/report-links-russian-billionaire-to-multibillion-tether-stake/"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Celo (şirket duyurusu)",
+      "kind": "Ödemeler",
+      "title": "Celo, yerel para birimi stablecoin'leri arasında döviz çevirimini büyütmek için Celo FX Alliance'ı kurdu",
+      "summary": "Celo Core Co., 28 Kasım'da Binance Blockchain Week'te Celo FX Alliance'ı duyurdu. Kurucu üyeler Opera, Frax, Schuman Financial, VNX Global, Ripio, IDRX, cNGN, Minteo ve Textile FX. Duyuruya göre Celo üzerinde 20 para biriminde 35 stablecoin işlem görüyor; bunların 11'i 2026'da eklendi. Celo Core Co., 2027'nin ilk çeyreğinin sonuna kadar her para birimi çiftinin fiyatını, hacmini, alış-satış farkını ve derinliğini gösteren herkese açık bir pano ile bir piyasa raporu yayımlamayı ve öncelikli bir para birimi çiftinde likiditeyi artırmayı taahhüt ediyor. Öncelikli çiftin hangisi olacağı ve likidite taahhüdünün büyüklüğü açıklanmadı.",
+      "relevance": "Sınır ötesi ödemede paranın dolara uğramadan bir yerel para biriminden diğerine çevrilebilmesi, Seismic'in müşterilerine sunduğu çok para birimli hesap ve yerel ödeme altyapısıyla aynı ihtiyaca dokunuyor. Bu bir iş birliği ve ölçüm planıdır; yeni bir ürün ya da düzenleyici onay içermiyor, somut teslimatlar 2027'nin ilk çeyreğine bırakıldı. Seismic'in Celo veya ittifak üyeleriyle açıklanmış bir ilişkisi yok.",
+      "url": "https://celo.org/blog/celo-core-co.-launches-the-celo-fx-alliance-to-grow-onchain-fx-between-the-world%E2%80%99s-local-currencies",
+      "image": "https://framerusercontent.com/images/bTqtEI9zg3qO2vllQxgKvdMp7xI.jpg?width=1352&height=706"
     },
     {
       "date": "2026-11-28",
@@ -907,7 +917,7 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.236"
+        "followers": "9.235"
       },
       {
         "handle": "xealistt",
@@ -919,7 +929,7 @@ window.SEISMIC_PULSE = {
         "handle": "NoxxW3",
         "name": "Noxx",
         "role": "Topluluk yöneticisi",
-        "followers": "4.066"
+        "followers": "4.065"
       },
       {
         "handle": "heathcliff_eth",
@@ -1038,7 +1048,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-30T04:37:40Z",
+    "checkedAt": "2026-11-30T06:37:23Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
