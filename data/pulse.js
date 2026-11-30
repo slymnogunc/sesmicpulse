@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-30T06:37:23Z",
+  "updatedAt": "2026-11-30T08:37:04Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,24 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "source": "Stablecoin Insider (DefiLlama verisi)",
+      "kind": "Pazar",
+      "title": "Toplam stablecoin arzı bir haftada 2,25 milyar dolar azalarak 282,17 milyar dolara indi",
+      "summary": "DefiLlama verisine dayanan 30 Kasım tarihli haftalık özete göre arz yüzde 0,79 geriledi. En büyük düşüş 1,14 milyar dolarla USDT'de görüldü; USDT 173,46 milyar dolarla toplamın yüzde 61,5'ini oluşturuyor. Dai 835 milyon dolar, USD1 ise 343 milyon dolar azaldı. Haftanın en büyük artışı 610 milyon dolarla USDC'de oldu. Zincirler arasında Ethereum 127,92 milyar, Tron 93,13 milyar dolarla ilk iki sırada.",
+      "relevance": "23 Kasım'daki 284,44 milyar dolarlık haftalık görünümün aynı kaynaktan gelen devamı. BitcoinWorld'ün 29 Kasım için aktardığı 278,6 milyar dolarlık rakamdan farklı; iki kaynağın hesaplama yöntemi aynı olmayabileceği için rakamlar birbirinin yerine kullanılmamalı. Seismic kendi stablecoin'ini çıkarmıyor; mevcut stablecoin'ler üzerinde çalışan ödeme altyapısı sunuyor. Piyasa verisidir, yön tahmini ya da yatırım yorumu değildir; kaynakta Seismic geçmiyor.",
+      "url": "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-30/"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "AD HOC NEWS (Federal Register'dan)",
+      "kind": "Düzenleme",
+      "title": "ABD Hazinesi'nin eyalet stablecoin rejimlerini onaylama kuralında görüş bildirme süresi 30 Kasım'da doluyor",
+      "summary": "AD HOC NEWS'un Federal Register'a dayanarak aktardığına göre ABD Hazinesi'nin GENIUS Act kapsamındaki geçici nihai kuralı için kamuoyu görüşleri 30 Kasım 2026'ya kadar alınıyor. Kural, Stablecoin Certification Review Committee'nin eyalet düzenleme rejimlerini nasıl değerlendireceğini belirliyor; süreç, dolaşımdaki ödeme stablecoin'i 10 milyar doları aşmayan eyalet lisanslı ihraççıları kapsıyor. Komite eksiksiz bir başvuruyu 30 gün içinde onaylıyor ya da reddediyor; onay için oybirliği gerekiyor, ret hâlinde eyalet düzenleyicisine değişiklik yapıp yeniden başvurması için en az 180 gün tanınıyor.",
+      "relevance": "Eyalet lisanslı stablecoin ihraççılarının hangi koşullarda faaliyet göstereceğini belirleyen sürecin bir adımı; 22 Kasım'daki senatör mektubuyla aynı konuya, eyalet yoluna ilişkin. Seismic stablecoin ihraç etmiyor; fintech ve neobank'lara stablecoin ödeme altyapısı sunuyor, bu yüzden kural Seismic'i doğrudan değil, üzerinde çalışılan stablecoin'lerin düzenleme ortamını ilgilendiriyor. Bu bir görüş alma süresinin bitişidir, kuralın son hâli ya da yeni bir karar değildir; kaynakta Seismic geçmiyor.",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/usdc-price-treasury-stablecoin-rule-reaches-comment-deadline/70568295"
+    },
     {
       "date": "2026-11-30",
       "source": "TokenPost (The Rollup söyleşisinden)",
@@ -917,7 +935,7 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.235"
+        "followers": "9.234"
       },
       {
         "handle": "xealistt",
@@ -1048,7 +1066,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-30T06:37:23Z",
+    "checkedAt": "2026-11-30T08:37:04Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
