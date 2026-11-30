@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-30T02:37:11Z",
+  "updatedAt": "2026-11-30T04:37:40Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,15 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "source": "TokenPost (The Rollup söyleşisinden)",
+      "kind": "Ödemeler",
+      "title": "Circle yöneticisi Kash Razzaghi: USDC dağıtımı cüzdan, banka ve fintech ortaklıklarıyla büyüyor; sırada yapay zekâ ajanlarının küçük ödemeleri var",
+      "summary": "TokenPost'un aktardığına göre Circle'ın ticari işlerden sorumlu yöneticisi Kash Razzaghi, The Rollup'a verdiği söyleşide USDC'yi ödeme ağlarına ve finans hizmetlerine yerleştirme planlarını anlattı. Razzaghi, Circle'ın dağıtım stratejisinin cüzdanlar, bankalar, dijital bankalar ve fintech şirketleriyle ortaklıklara dayandığını, yüzlerce kurumun stablecoin'leri ürünlerine eklediğini söyledi. Yapay zekâ ajanlarının yaptığı ödemelerin ortalama 30 sent civarında olduğunu, kart işlemlerinin ise yüzde 1–2 artı 30 sent ücretle bu kadar küçük ödemeler için pahalı kaldığını belirtti; Circle'ın Arc blok zincirini ajan ekonomisi için geliştirdiğini ekledi.",
+      "relevance": "Stablecoin'in son kullanıcıya dijital bankalar ve fintech'ler üzerinden ulaştığını bir ihraççının ağzından gösteriyor; Seismic de neobank ve fintech'lere stablecoin ödeme altyapısı sunuyor. Söyleşideki ifadeler Circle yöneticisinin görüş ve beklentileridir, kesinleşmiş sonuç değildir. Seismic'in Circle ile açıklanmış bir ilişkisi yok; kaynakta Seismic geçmiyor.",
+      "url": "https://www.tokenpost.com/news/business/64706"
+    },
     {
       "date": "2026-11-30",
       "source": "BitcoinWorld (DefiLlama verisi)",
@@ -808,7 +817,7 @@ window.SEISMIC_PULSE = {
         "channel": "Octopus Fintech Hub",
         "title": "Why Banks Say No to Stablecoin Startups — and How Seismic Got a Yes",
         "duration": "29:59",
-        "views": 949,
+        "views": 950,
         "summary": "Bankaları neyin ikna ettiği, Seismic'in köprü yerine neden kendi zincirini kurduğu ve uyumun neden mühendislik problemi olduğu."
       },
       {
@@ -898,7 +907,7 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.237"
+        "followers": "9.236"
       },
       {
         "handle": "xealistt",
@@ -1029,7 +1038,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-30T02:37:11Z",
+    "checkedAt": "2026-11-30T04:37:40Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
