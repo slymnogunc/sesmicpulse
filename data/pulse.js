@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-30T00:37:58Z",
+  "updatedAt": "2026-11-30T02:37:11Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,15 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "source": "BitcoinWorld (DefiLlama verisi)",
+      "kind": "Pazar",
+      "title": "Toplam stablecoin piyasa değeri 29 Kasım'da 278,6 milyar dolar olarak ölçüldü",
+      "summary": "BitcoinWorld'ün PANews üzerinden aktardığı DefiLlama verisine göre tüm zincirlerdeki stablecoin'lerin toplam piyasa değeri 29 Kasım'da 278,636 milyar dolardı. Kaynak yalnızca toplam rakamı veriyor; token ya da zincir bazında döküm, önceki dönemle karşılaştırma ve değişim oranı içermiyor.",
+      "relevance": "23 Kasım'da 284,44 milyar dolar olarak aktarılan haftalık görünümün ardından gelen yeni bir veri noktası; iki rakam farklı kaynaklardan aktarıldığı için aradaki fark kesin bir değişim hesabı sayılmamalı. Seismic kendi stablecoin'ini çıkarmıyor; mevcut stablecoin'ler üzerinde çalışan ödeme altyapısı sunuyor. Piyasa verisidir, yön tahmini ya da yatırım yorumu değildir; kaynakta Seismic geçmiyor.",
+      "url": "https://bitcoinworld.co.in/stablecoin-market-cap-278-billion/"
+    },
     {
       "date": "2026-11-29",
       "source": "TokenPost",
@@ -889,7 +898,7 @@ window.SEISMIC_PULSE = {
         "handle": "lyronctk",
         "name": "Lyron",
         "role": "Kurucu",
-        "followers": "9.238"
+        "followers": "9.237"
       },
       {
         "handle": "xealistt",
@@ -901,7 +910,7 @@ window.SEISMIC_PULSE = {
         "handle": "NoxxW3",
         "name": "Noxx",
         "role": "Topluluk yöneticisi",
-        "followers": "4.067"
+        "followers": "4.066"
       },
       {
         "handle": "heathcliff_eth",
@@ -1020,7 +1029,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-30T00:37:58Z",
+    "checkedAt": "2026-11-30T02:37:11Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
