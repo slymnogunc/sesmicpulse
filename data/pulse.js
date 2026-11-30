@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-29T22:39:23Z",
+  "updatedAt": "2026-11-30T00:37:58Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,16 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-29",
+      "source": "TokenPost",
+      "kind": "Pazar",
+      "title": "Sky'ın stUSDS borç verme havuzunda çekimler durdu: 150–160 milyon dolarlık mevduata erişilemiyor",
+      "summary": "TokenPost'a göre Sky'ın stUSDS borç verme piyasası günlerdir tamamen ödünç verilmiş durumda; bu yüzden yaklaşık 150–160 milyon dolarlık mevduat çekilemiyor. Çekimler ancak borçlular kredilerini geri ödediğinde ya da havuza yeni mevduat geldiğinde yeniden açılabilecek. USDS stablecoin'i 1 dolar seviyesine yakın işlem görmeyi sürdürüyor; durum tasarruf token'ı sUSDS'yi değil, yalnızca stUSDS'yi etkiliyor.",
+      "relevance": "Stablecoin'in kendisi ile onun üzerine kurulan getiri ürününün farklı likidite riskleri taşıdığını gösteriyor; stablecoin bakiyesine getiri sunan fintech ve neobank'lar için dikkat edilecek bir nokta. Seismic'in Sky ile ilişkisi yok.",
+      "url": "https://www.tokenpost.com/news/investing/64558",
+      "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/599eed32a2b38601f8f6753302a6105e2cb022eed7df862db23347d70187d6d3.webp"
+    },
     {
       "date": "2026-11-29",
       "source": "Bitcoin.com News (Financial Times'tan)",
@@ -1010,8 +1020,8 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-29T22:39:23Z",
-    "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–29 Kasım arasında ana dallara yeni commit düşmedi.",
+    "checkedAt": "2026-11-30T00:37:58Z",
+    "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
         "name": "seismic-reth",
