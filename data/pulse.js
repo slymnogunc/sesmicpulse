@@ -3,7 +3,7 @@
    Discord içerikleri için data/discord.js dosyasını (veya admin.html sayfasını) kullanın.
    Şema: GUNCELLEME-REHBERI.md */
 window.SEISMIC_PULSE = {
-  "updatedAt": "2026-11-30T08:37:04Z",
+  "updatedAt": "2026-11-30T10:37:13Z",
   "lead": {
     "kind": "YouTube",
     "date": "2026-11-16",
@@ -88,6 +88,36 @@ window.SEISMIC_PULSE = {
     ]
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "source": "The Crypto Times (ED açıklamasından)",
+      "kind": "Uyum",
+      "title": "Hindistan'da Enforcement Directorate, stablecoin ile sınır ötesi para transferi soruşturmasında Aspora ve Dodo Payments'ın adreslerinde arama yaptı",
+      "summary": "Hindistan'ın mali suçlar kurumu Enforcement Directorate (ED), 26–27 Kasım'da Bengaluru'da dört adreste arama yaptığını 30 Kasım'da duyurdu. ED'nin iddiasına göre para transferi uygulaması Aspora, yurt dışındaki müşterilerden topladığı parayı USDT ve USDC'ye çevirip Hindistan'daki kripto platformlarında rupiye bozdurdu; bu yolla yaklaşık 4.000 crore rupi, kambiyo yasası FEMA'ya aykırı biçimde aktarıldı. Ödeme platformu Dodo Payments'ın da yetkili kuruluş olmadan, yurt dışındaki şirketleri üzerinden sınır ötesi ödeme topladığı öne sürülüyor. Gözaltı ya da suçlama yok.",
+      "relevance": "Stablecoin ile sınır ötesi ödeme yapan fintech'lerin, paranın ulaştığı ülkedeki kambiyo ve lisans kurallarıyla nasıl karşı karşıya gelebildiğini gösteriyor; Seismic'in fintech ve neobank'lara sağladığı ödeme altyapısıyla aynı alan. Dikkat: bunlar ED'nin iddialarıdır; soruşturma sürüyor, kimse suçlanmadı ve bir ihlal kesinleşmedi. Seismic'in Aspora veya Dodo Payments ile ilişkisi yok; kaynakta Seismic geçmiyor.",
+      "url": "https://www.cryptotimes.io/2026/11/30/indias-ed-searches-aspora-dodo-payments-in-4000-inr-crore-stablecoin-probe/",
+      "image": "https://www.cryptotimes.io/wp-content/uploads/2026/11/Indias-ED-Searches-Aspora-Dodo-Payments-in-%E2%82%B94000-Crore-Stablecoin-Probe.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "CCN",
+      "kind": "Gizlilik",
+      "title": "Helius'un Solana'daki gizli transfer protokolü Privacy Rings'te 600 bin doları aşan varlık tutuluyor; işletmelere yönelik sürüm denetimde",
+      "summary": "Solana altyapı sağlayıcısı Helius, 10 Kasım'da Privacy Rings'i başlattı. Varsayılan sürümde gizli bakiyeler arasındaki transferlerde varlık türü ve tutar gizleniyor, gönderen ve alıcı cüzdan adresleri ise açık kalıyor. CCN'in Solscan verisinden aktardığına göre protokole bağlı iki hesapta 25 Kasım'da toplam 600 bin doların üzerinde varlık vardı ve önceki 30 günde yaklaşık 35 bin işlem kaydedildi. İşletmelere, işlemlerini kimin görebileceği konusunda daha fazla denetim vermesi planlanan Custom Rings sürümü hâlâ güvenlik denetiminden geçiyor.",
+      "relevance": "Açık bir zincirde tedarikçi fiyatlarının, maaş tutarlarının ve hazine bakiyelerinin görünür olması, Seismic'in de çözmeye çalıştığı sorun; burada aynı soruna Solana üzerinde farklı bir yöntemle yaklaşılıyor. Dikkat: rakamlar belirli bir andaki bakiyeyi ve işlem sayısını gösteriyor, gizli ödemelerin toplam değerini değil; işletme sürümü henüz yayında değil. Seismic'in Helius veya Solana ile ilişkisi yok; kaynakta Seismic geçmiyor.",
+      "url": "https://www.ccn.com/news/crypto/solana-privacy-rings-helius-business-payments/",
+      "image": "https://www.ccn.com/wp-content/uploads/2026/01/solana-sol-breakout.webp"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "TokenPost",
+      "kind": "Pazar",
+      "title": "10 bin dolardan fazla stablecoin tutan adres sayısı bir yıl önceki düzeyine geriledi",
+      "summary": "TokenPost'un 30 Kasım tarihli haberine göre 10 bin dolardan fazla stablecoin tutan adreslerin sayısı, kasım başında 1,75 milyonun üzerine çıkarak rekor kırdıktan sonra yaklaşık olarak bir yıl önceki düzeyine döndü. Haberde güncel adres sayısı verilmiyor.",
+      "relevance": "Aynı gün yayımlanan haftalık arz verisiyle birlikte okunabilecek bir kullanım göstergesi: büyük bakiyeli stablecoin adreslerinin sayısı kasım ayındaki zirveden geriledi. Seismic kendi stablecoin'ini çıkarmıyor; mevcut stablecoin'ler üzerinde çalışan ödeme altyapısı sunuyor. Dikkat: haber kısa, kesin rakam ve veri kaynağı belirtilmiyor; piyasa verisidir, yön tahmini ya da yatırım yorumu değildir. Kaynakta Seismic geçmiyor.",
+      "url": "https://www.tokenpost.com/news/investing/64833",
+      "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/508e1ecfbda18fde51b906f33d7f68e2144d6b322587bb8b0bee3c0e0dced953.webp"
+    },
     {
       "date": "2026-11-30",
       "source": "Stablecoin Insider (DefiLlama verisi)",
@@ -845,7 +875,7 @@ window.SEISMIC_PULSE = {
         "channel": "Octopus Fintech Hub",
         "title": "Why Banks Say No to Stablecoin Startups — and How Seismic Got a Yes",
         "duration": "29:59",
-        "views": 950,
+        "views": 951,
         "summary": "Bankaları neyin ikna ettiği, Seismic'in köprü yerine neden kendi zincirini kurduğu ve uyumun neden mühendislik problemi olduğu."
       },
       {
@@ -1066,7 +1096,7 @@ window.SEISMIC_PULSE = {
   },
   "github": {
     "org": "SeismicSystems",
-    "checkedAt": "2026-11-30T08:37:04Z",
+    "checkedAt": "2026-11-30T10:37:13Z",
     "status": "Ana dallarda son değişiklik 9 Kasım'da. 10–30 Kasım arasında ana dallara yeni commit düşmedi.",
     "repos": [
       {
